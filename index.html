@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>nemo – offline together</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="top"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo-link">
+        <div class="logo">
+          <div class="logo-mark">
+            <!-- Logo-Datei hier ablegen: images/nemo-logo.png -->
+            <img src="images/nemo-logo.png" alt="nemo Logo" />
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">nemo</span>
+            <span class="logo-tagline">offline together</span>
+          </div>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="#how">Worum geht’s?</a>
+        <a href="#for-whom">Für wen?</a>
+        <a href="#partners">Für Partner</a>
+        <a href="#contact">Kontakt</a>
+        <a href="#newsletter" class="nav-cta">Frühzugang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="eyebrow">offline together</p>
+          <p class="status-pill">
+            Geplanter Start: Sommersemester 2027 in Tübingen
+          </p>
+          <h1>Die Event-Plattform<br>für echte Begegnungen.</h1>
+          <p class="hero-text">
+            Nemo zeigt dir jeden Tag ein paar passende Mikro-Events in deiner Stadt – damit du
+            leichter rausgehst und Leute triffst, die zu deinem Alltag passen.
+          </p>
+          <div class="hero-actions">
+            <a href="#newsletter" class="btn primary">Ich will Frühzugang</a>
+            <a href="#how" class="btn ghost">Kurz erklären</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="swipe-stack">
+            <div class="swipe-card shadow-card"></div>
+            <div class="swipe-card shadow-card second"></div>
+            <div class="swipe-card main" id="swipe-card">
+              <div class="swipe-top">
+                <span class="swipe-chip">Mini-Intro</span>
+                <span class="swipe-hint">Swipe, → / ↓ oder Buttons nutzen</span>
+              </div>
+              <p class="swipe-label" id="swipe-label"></p>
+              <h2 class="swipe-title" id="swipe-title"></h2>
+              <p class="swipe-text" id="swipe-text"></p>
+              <div class="swipe-actions">
+                <button type="button" class="swipe-btn skip" id="swipe-skip">
+                  <span class="icon">→</span>
+                  <span class="btn-text">Nächste Karte</span>
+                </button>
+                <button type="button" class="swipe-btn go" id="swipe-go">
+                  <span class="icon">↓</span>
+                  <span class="btn-text">Mehr dazu</span>
+                </button>
+              </div>
+              <div class="swipe-indicators">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORUM GEHT'S -->
+    <section id="how" class="section section-sand">
+      <div class="section-inner">
+        <h2>Worum es bei Nemo geht.</h2>
+        <p class="section-lead">
+          Deine Stadt ist voller kleiner Events – vieles geht aber in Feeds und Gruppen unter.
+          Nemo filtert das für dich auf eine kleine, passende Auswahl pro Tag.
+        </p>
+        <div class="cards-3">
+          <article class="card">
+            <h3>Tägliche Vorschläge</h3>
+            <p>Ein kurzer Feed statt Event-Overload.</p>
+          </article>
+          <article class="card">
+            <h3>In deiner Nähe</h3>
+            <p>Entdecke, was heute um dich herum passiert – und merke dir Events, auf die du Bock hast.</p>
+          </article>
+          <article class="card">
+            <h3>Kein Dating</h3>
+            <p>Fokus auf Erlebnisse und echte Begegnungen, nicht auf Matches.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FÜR WEN -->
+    <section id="for-whom" class="section section-blue">
+      <div class="section-inner">
+        <h2>Für alle, die nicht nur scrollen wollen.</h2>
+        <p class="section-lead">
+          Nemo ist für Studis, junge Berufstätige und alle, die ihre Stadt aktiv nutzen wollen –
+          neu in der Stadt oder schon lange da.
+        </p>
+        <div class="cards-3">
+          <article class="pill-card">
+            <h3>Neu in der Stadt</h3>
+            <p>Leichte Anschlussmomente und Formate zum Ankommen.</p>
+          </article>
+          <article class="pill-card">
+            <h3>Schon länger hier</h3>
+            <p>Neue Spots und kleine Events abseits vom Standard.</p>
+          </article>
+          <article class="pill-card">
+            <h3>Spontan raus</h3>
+            <p>Heute Lust auf was? Schau, was in den nächsten Stunden passiert.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="section section-lilac">
+      <div class="section-inner newsletter-grid">
+        <div>
+          <h2>Frühzugang & Updates.</h2>
+          <p class="section-lead">
+            Wir bauen Nemo gerade. Der erste Start ist für das Sommersemester 2027 in Tübingen geplant –
+            danach kommen weitere Uni-Städte dazu. Über den Newsletter bekommst du:
+          </p>
+          <ul class="list">
+            <li>Frühzugang, wenn Nemo in deiner Stadt startet</li>
+            <li>Einladungen zu Test-Events</li>
+            <li>Einblicke, wie wir die App bauen</li>
+          </ul>
+        </div>
+        <form class="form" action="#" method="post">
+          <div class="form-row">
+            <label for="email">Deine E-Mail-Adresse</label>
+            <input id="email" name="email" type="email" placeholder="du@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="city">Stadt</label>
+            <select id="city" name="city">
+              <option value="tuebingen">Tübingen</option>
+              <option value="leipzig">Leipzig</option>
+              <option value="berlin">Berlin</option>
+              <option value="other">Andere</option>
+            </select>
+            <p class="form-note">
+              Wir starten zum Sommersemester 2027 zuerst in Tübingen.
+              Andere Städte folgen später – du kannst dich aber jetzt schon eintragen.
+            </p>
+          </div>
+          <div class="form-row checkbox-row">
+            <label>
+              <input type="checkbox" name="consent_newsletter" required />
+              Ich bin einverstanden, dass Nemo mir E-Mails zu Produktupdates und Events schickt.
+              (Widerruf jederzeit möglich.)
+            </label>
+          </div>
+          <button type="submit" class="btn primary full-width">Ich will Frühzugang</button>
+          <p class="form-note">
+            Mehr Infos findest du in unserer
+            <a href="datenschutz.html">Datenschutzerklärung</a>.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- PARTNER -->
+    <section id="partners" class="section section-green">
+      <div class="section-inner partner-grid">
+        <div>
+          <h2>Für Bars, Cafés, Vereine &amp; Kulturorte.</h2>
+          <p class="section-lead">
+            Ihr habt offene Abende, kleine Events oder regelmäßige Formate und wollt die passenden Leute
+            ansprechen? Nemo macht eure Orte als Spot sichtbar – ohne kompliziertes Marketing.
+          </p>
+        </div>
+        <div class="card card-on-green">
+          <h3>Interesse an einer Zusammenarbeit?</h3>
+          <p>Schreibt uns kurz, wie euer Ort aussieht und was ihr anbietet.</p>
+          <a href="#contact" class="btn light full-width">Partner-Infos anfragen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-light">
+      <div class="section-inner">
+        <h2>Fragen, die oft auftauchen.</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Ist Nemo eine Dating-App?</summary>
+            <p>
+              Nein. Bei Nemo geht es um Events und Begegnungen im Alltag – ohne Swipen nach Matches
+              und ohne Dating-Fokus.
+            </p>
+          </details>
+          <details>
+            <summary>Kostet Nemo etwas?</summary>
+            <p>
+              In der ersten Phase kannst du Nemo kostenlos testen.
+              Langfristig arbeiten wir an einem fairen Modell für alle.
+            </p>
+          </details>
+          <details>
+            <summary>Was passiert mit meinen Daten?</summary>
+            <p>
+              Wir nutzen deine Daten nur, um dir Nemo bereitzustellen und dir zu sagen,
+              wann es in deiner Stadt losgeht. Details stehen in unserer
+              <a href="datenschutz.html">Datenschutzerklärung</a>.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="contact" class="section section-light">
+      <div class="section-inner contact-grid">
+        <div>
+          <h2>Melde dich bei uns.</h2>
+          <p>
+            Du hast Fragen oder willst Nemo testen – an deiner Hochschule, in deiner Stadt oder in deiner Bar?
+            Schreib uns einfach.
+          </p>
+          <p class="contact-email">
+            E-Mail: <a href="mailto:hello@nemo-app.de">hello@nemo-app.de</a>
+          </p>
+        </div>
+        <form class="form" action="#" method="post">
+          <div class="form-row">
+            <label for="name">Name (optional)</label>
+            <input id="name" name="name" type="text" placeholder="Dein Name" />
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Deine E-Mail-Adresse</label>
+            <input id="contact-email" name="email" type="email" placeholder="du@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Womit können wir dir helfen?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Kurz erzählen, worum es geht." required></textarea>
+          </div>
+          <button type="submit" class="btn primary full-width">Nachricht an uns schicken</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-copy">
+        Nemo UG (haftungsbeschränkt) entwickelt und betreibt eine mobile Social-App,
+        die Menschen über lokale Events im echten Leben zusammenbringt.
+        Geplanter Pilotstart: Sommersemester 2027 in Tübingen.
+      </span>
+      <div class="footer-links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutzerklärung</a>
+        <a href="agb.html">AGB</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const cards = [
+        {
+          label: 'Worum geht’s?',
+          sectionId: 'how',
+          title: 'Wenige Vorschläge statt Overload.',
+          text: 'Nemo filtert deine Stadt auf ein paar passende Events pro Tag.'
+        },
+        {
+          label: 'Für wen?',
+          sectionId: 'for-whom',
+          title: 'Für Leute, die raus wollen.',
+          text: 'Neu, eingesessen, spontan – Hauptsache du hast Lust auf echte Begegnungen.'
+        },
+        {
+          label: 'Frühzugang',
+          sectionId: 'newsletter',
+          title: 'Sei bei den ersten dabei.',
+          text: 'Hol dir Frühzugang und Einladungen zu Test-Events.'
+        },
+        {
+          label: 'Partner',
+          sectionId: 'partners',
+          title: 'Mach deinen Ort zum Spot.',
+          text: 'Zeig deine Events dort, wo Leute wirklich hingehen wollen.'
+        }
+      ];
+
+      let currentIndex = 0;
+
+      const labelEl = document.getElementById('swipe-label');
+      const titleEl = document.getElementById('swipe-title');
+      const textEl = document.getElementById('swipe-text');
+      const skipBtn = document.getElementById('swipe-skip');
+      const goBtn = document.getElementById('swipe-go');
+      const mainCard = document.getElementById('swipe-card');
+      const dots = document.querySelectorAll('.swipe-indicators .dot');
+      const topShadow = document.querySelector('.swipe-card.shadow-card');
+      const backShadow = document.querySelector('.swipe-card.shadow-card.second');
+
+      function renderCard(fromStack) {
+        const card = cards[currentIndex];
+        if (!card) return;
+
+        labelEl.textContent = card.label;
+        titleEl.textContent = card.title;
+        textEl.textContent = card.text;
+
+        dots.forEach(function (dot, index) {
+          dot.classList.toggle('active', index === currentIndex);
+        });
+
+        // Klassen und Basiszustand zurücksetzen
+        mainCard.classList.remove('fly-left', 'fly-right', 'pulse');
+
+        // Schattenkarten zurück in Stack-Position
+        if (topShadow && backShadow) {
+          topShadow.style.transform = 'translateY(16px) scale(0.96)';
+          backShadow.style.transform = 'translateY(32px) scale(0.92)';
+        }
+
+        if (fromStack) {
+          // neue Karte "von hinten" holen
+          mainCard.style.transition = 'none';
+          mainCard.style.transform = 'translateX(20%) scale(0.95)';
+          mainCard.style.opacity = '0';
+
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              mainCard.style.transition =
+                'transform 0.35s ease-out, opacity 0.35s ease-out';
+              mainCard.style.transform = 'translateX(0) scale(1)';
+              mainCard.style.opacity = '1';
+            });
+          });
+        } else {
+          mainCard.style.transition =
+            'transform 0.35s ease-out, opacity 0.35s ease-out';
+          mainCard.style.transform = 'translateX(0) scale(1)';
+          mainCard.style.opacity = '1';
+        }
+      }
+
+      function animateSkip(direction) {
+        const cls = direction === 'left' ? 'fly-left' : 'fly-right';
+        mainCard.classList.add(cls);
+
+        // Schattenkarten bewegen sich nach oben / werden größer
+        if (topShadow && backShadow) {
+          topShadow.style.transform = 'translateY(8px) scale(1)';
+          backShadow.style.transform = 'translateY(16px) scale(0.96)';
+        }
+
+        setTimeout(function () {
+          if (direction === 'left') {
+            currentIndex = (currentIndex + 1) % cards.length;
+          } else {
+            currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+          }
+          renderCard(true);
+        }, 320);
+      }
+
+      skipBtn.addEventListener('click', function () {
+        animateSkip('left');
+      });
+
+      goBtn.addEventListener('click', function () {
+        const card = cards[currentIndex];
+        const target = document.getElementById(card.sectionId);
+        if (target) {
+          mainCard.classList.add('pulse');
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(function () {
+            mainCard.classList.remove('pulse');
+          }, 350);
+        }
+      });
+
+      // Swipe auf Touch
+      let touchStartX = null;
+
+      mainCard.addEventListener('touchstart', function (event) {
+        const firstTouch = event.touches[0];
+        touchStartX = firstTouch.clientX;
+      });
+
+      mainCard.addEventListener('touchend', function (event) {
+        if (touchStartX === null) return;
+        const touchEndX = event.changedTouches[0].clientX;
+        const deltaX = touchEndX - touchStartX;
+        if (deltaX < -40) {
+          animateSkip('left');
+        } else if (deltaX > 40) {
+          animateSkip('right');
+        }
+        touchStartX = null;
+      });
+
+      // Pfeiltasten
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'ArrowRight') animateSkip('left');
+        if (event.key === 'ArrowLeft') animateSkip('right');
+        if (event.key === 'ArrowDown') {
+          const card = cards[currentIndex];
+          const target = document.getElementById(card.sectionId);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+
+      renderCard(false);
+    });
+  </script>
+</body>
+</html>
