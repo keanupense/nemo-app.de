@@ -14,7 +14,7 @@
       <a href="#top" class="logo-link">
         <div class="logo">
           <div class="logo-mark">
-            <!-- Logo-Datei hier ablegen: images/nemo-logo.png -->
+            <!-- Logo aus PDF als PNG exportieren: images/nemo-logo.png -->
             <img src="images/nemo-logo.png" alt="nemo Logo" />
           </div>
           <div class="logo-text">
@@ -96,15 +96,15 @@
           Nemo filtert das für dich auf eine kleine, passende Auswahl pro Tag.
         </p>
         <div class="cards-3">
-          <article class="card">
+          <article class="card soft">
             <h3>Tägliche Vorschläge</h3>
             <p>Ein kurzer Feed statt Event-Overload.</p>
           </article>
-          <article class="card">
+          <article class="card soft">
             <h3>In deiner Nähe</h3>
             <p>Entdecke, was heute um dich herum passiert – und merke dir Events, auf die du Bock hast.</p>
           </article>
-          <article class="card">
+          <article class="card soft">
             <h3>Kein Dating</h3>
             <p>Fokus auf Erlebnisse und echte Begegnungen, nicht auf Matches.</p>
           </article>
@@ -336,17 +336,14 @@
           dot.classList.toggle('active', index === currentIndex);
         });
 
-        // Klassen und Basiszustand zurücksetzen
         mainCard.classList.remove('fly-left', 'fly-right', 'pulse');
 
-        // Schattenkarten zurück in Stack-Position
         if (topShadow && backShadow) {
           topShadow.style.transform = 'translateY(16px) scale(0.96)';
           backShadow.style.transform = 'translateY(32px) scale(0.92)';
         }
 
         if (fromStack) {
-          // neue Karte "von hinten" holen
           mainCard.style.transition = 'none';
           mainCard.style.transform = 'translateX(20%) scale(0.95)';
           mainCard.style.opacity = '0';
@@ -371,7 +368,6 @@
         const cls = direction === 'left' ? 'fly-left' : 'fly-right';
         mainCard.classList.add(cls);
 
-        // Schattenkarten bewegen sich nach oben / werden größer
         if (topShadow && backShadow) {
           topShadow.style.transform = 'translateY(8px) scale(1)';
           backShadow.style.transform = 'translateY(16px) scale(0.96)';
@@ -403,7 +399,7 @@
         }
       });
 
-      // Swipe auf Touch
+      // Touch-Swipe
       let touchStartX = null;
 
       mainCard.addEventListener('touchstart', function (event) {
@@ -423,7 +419,7 @@
         touchStartX = null;
       });
 
-      // Pfeiltasten
+      // Keyboard
       document.addEventListener('keydown', function (event) {
         if (event.key === 'ArrowRight') animateSkip('left');
         if (event.key === 'ArrowLeft') animateSkip('right');

@@ -72,19 +72,18 @@ body {
 .logo-mark {
   width: 40px;
   height: 40px;
-  border-radius: 14px;
-  background: #f6e98b;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .logo-mark img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  display: block;
 }
 
 .logo-text {
@@ -472,28 +471,42 @@ body {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
 }
 
+/* weiches, leicht transparentes Weiß in der Sand-Sektion (Xiaomo Feedback) */
+.section-sand .card.soft {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+}
+
 .card-on-green {
   background: rgba(255, 255, 255, 0.92);
 }
 
-/* 3 farbige Info-Balken */
+/* 3 farbige Info-Balken – mit pink in der Mitte */
 
 .section-blue .pill-card:nth-child(1) {
-  background: rgba(249, 237, 197, 0.96);
+  background: rgba(249, 237, 197, 0.96); /* gelb */
 }
 
 .section-blue .pill-card:nth-child(2) {
-  background: rgba(229, 244, 255, 0.96);
+  background: #ffd9f2; /* rosa, besser lesbar als blau */
 }
 
 .section-blue .pill-card:nth-child(3) {
-  background: rgba(244, 230, 255, 0.96);
+  background: rgba(244, 230, 255, 0.96); /* lila */
 }
 
 .pill-card {
   border-radius: 999px;
   padding: 18px 22px;
   border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.pill-card h3 {
+  margin: 0 0 6px;
+}
+
+.pill-card p {
+  margin: 0;
 }
 
 /* FAQ */
@@ -677,7 +690,13 @@ textarea:focus {
     transform: none;
   }
 
-  .pill-card {
+  /* Für-wen-Section mobile: Cards wie im Screenshot zentriert und untereinander */
+  .section-blue .cards-3 {
+    max-width: 480px;
+    margin: 24px auto 0;
+  }
+
+  .section-blue .pill-card {
     border-radius: 18px;
   }
 }
